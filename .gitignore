@@ -12,3 +12,7 @@ wheels/
 
 # Database Storage
 db.sqlite3
+
+
+# Default Django file not to be added 
+staticfiles/
